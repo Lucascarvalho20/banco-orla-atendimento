@@ -12,22 +12,22 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@aws-sdk/client-eventbridge": "^3.1171.0",
-    "@aws-sdk/client-sns": "^3.1171.0",
+    "@aws-sdk/client-eventbridge": "^3.1189.0",
+    "@aws-sdk/client-sns": "^3.1189.0",
     "@fastify/cookie": "^11.1.5",
-    "@fastify/cors": "^11.4.1",
-    "@fastify/helmet": "^13.2.0",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/rate-limit": "^11.3.0",
     "@orla/ai": "workspace:*",
     "@orla/db": "workspace:*",
     "@orla/shared": "workspace:*",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.9",
     "prom-client": "^15.1.3",
     "socket.io": "^4.8.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "socket.io-client": "^4.8.4",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   }
 }
