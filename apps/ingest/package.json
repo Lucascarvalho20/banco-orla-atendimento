@@ -15,11 +15,11 @@
     "kb:events": "tsx scripts/events-setup.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-eventbridge": "^3.1171.0",
-    "@aws-sdk/client-lambda": "^3.1169.0",
-    "@aws-sdk/client-s3": "^3.1169.0",
-    "@aws-sdk/client-sns": "^3.1171.0",
-    "@aws-sdk/client-sqs": "^3.1169.0",
+    "@aws-sdk/client-eventbridge": "^3.1194.0",
+    "@aws-sdk/client-lambda": "^3.1194.0",
+    "@aws-sdk/client-s3": "^3.1194.0",
+    "@aws-sdk/client-sns": "^3.1194.0",
+    "@aws-sdk/client-sqs": "^3.1194.0",
     "@orla/ai": "workspace:*",
     "@orla/db": "workspace:*",
     "@orla/shared": "workspace:*",
@@ -27,10 +27,10 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.166",
     "@types/pg": "^8.23.1",
     "esbuild": "^0.28.2",
-    "fflate": "^0.8.3",
-    "tsx": "^4.23.15"
+    "fflate": "^0.8.4",
+    "tsx": "^4.23.16"
   }
 }
